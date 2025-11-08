@@ -1,0 +1,16 @@
+{
+  "name": "@ellg/hypc",
+  "module": "index.ts",
+  "type": "module",
+  "private": false,
+  "version": "0.1.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
